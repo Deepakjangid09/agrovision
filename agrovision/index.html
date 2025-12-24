@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroVision - AI Crop Disease Detection</title>
+    <meta name="description" content="AI-Based Leaf Disease Detection for Cowpea and Cluster Bean using MobileNetV2.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FontAwesome if needed, or use SVG icons -->
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Agro<span class="highlight">Vision</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo" class="nav-btn">Try Demo</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">AI-Powered Agriculture</span>
+                <h1>Protect Your Crops with <br><span class="gradient-text">Artificial Intelligence</span></h1>
+                <p class="hero-subtitle">Instantly detect diseases in Cowpea and Cluster Bean crops using advanced
+                    Computer Vision. Get actionable remedies and save your yield.</p>
+                <div class="hero-buttons">
+                    <a href="#demo" class="btn btn-primary">Start Detection</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract tech/agri visual constructed with CSS/SVG later -->
+                <div class="scan-animation">
+                    <div class="scan-line"></div>
+                    <div class="leaf-icon">🌿</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+        <!-- About / Problem / Objectives Grid -->
+        <section id="about" class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Project Overview</h2>
+                    <p>Bridging the gap between technology and agriculture.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card info-card">
+                        <div class="icon-box">⚠️</div>
+                        <h3>The Problem</h3>
+                        <p>Farmers often struggle to identify crop diseases correctly, leading to the overuse of harmful
+                            fertilizers like urea. This damages both the crops and soil quality while increasing costs.
+                        </p>
+                    </div>
+                    <div class="card info-card">
+                        <div class="icon-box">🎯</div>
+                        <h3>Our Objective</h3>
+                        <p>To provide an automatic, instant disease detection system for Cowpea and Cluster Bean. We aim
+                            to offer safe, organic, and chemical remedies to reduce environmental impact.</p>
+                    </div>
+                    <div class="card info-card">
+                        <div class="icon-box">🧠</div>
+                        <h3>The Solution</h3>
+                        <p>AgroVision uses MobileNetV2, a deep learning model, to analyze leaf images. It provides
+                            real-time predictions with 90-95% accuracy and suggests actionable treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dataset & Tech Stack -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-half">
+                        <h3>Dataset Details</h3>
+                        <ul class="feature-list">
+                            <li><strong>Cowpea:</strong> Leaf Spot, Healthy</li>
+                            <li><strong>Cluster Bean:</strong> Powdery Mildew, Healthy</li>
+                            <li><strong>Preprocessing:</strong> Resizing (224x224), Normalization, Augmentation</li>
+                        </ul>
+                    </div>
+                    <div class="col-half">
+                        <h3>Technology Stack</h3>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>Keras</span>
+                            <span>OpenCV</span>
+                            <span>MobileNetV2</span>
+                            <span>Streamlit (Simulated)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Computer Vision Workflow -->
+        <section class="section-padding bg-dark text-white">
+            <div class="container">
+                <div class="section-header">
+                    <h2>How It Works</h2>
+                    <p>From image to insight in milliseconds.</p>
+                </div>
+                <div class="workflow-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h4>Upload</h4>
+                        <p>User uploads a leaf image.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h4>Preprocessing</h4>
+                        <p>Resize to 224x224 & Normalize.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h4>AI Analysis</h4>
+                        <p>MobileNetV2 extracts features.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h4>Result</h4>
+                        <p>Disease prediction & remedies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEMO SECTION -->
+        <section id="demo" class="section-padding demo-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Live Disease Detection</h2>
+                    <p>Upload a leaf image to test the AI model.</p>
+                </div>
+
+                <div class="detector-container">
+                    <!-- Upload State -->
+                    <div class="upload-area" id="uploadArea">
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+                        <div class="upload-content">
+                            <div class="upload-icon">📁</div>
+                            <h3>Click to Upload Image</h3>
+                            <p>or drag and drop here</p>
+                            <span class="file-hint">Supports JPG, PNG</span>
+                        </div>
+                    </div>
+
+                    <!-- Preview & Processing State (Hidden by default) -->
+                    <div class="preview-area hidden" id="previewArea">
+                        <div class="image-wrapper">
+                            <img id="imagePreview" src="" alt="Leaf Preview">
+                            <div class="scan-overlay" id="scanOverlay">
+                                <div class="scan-bar"></div>
+                            </div>
+                        </div>
+                        <div class="processing-status" id="processingStatus">
+                            <div class="spinner"></div>
+                            <p>Analyzing leaf patterns...</p>
+                        </div>
+                    </div>
+
+                    <!-- Result State (Hidden by default) -->
+                    <div class="result-area hidden" id="resultArea">
+                        <div class="result-card">
+                            <div class="result-header">
+                                <h3 id="diseaseName">Disease Name</h3>
+                                <span class="confidence-badge" id="confidenceScore">95% Confidence</span>
+                            </div>
+
+                            <div class="severity-indicator">
+                                <span>Severity:</span>
+                                <div class="severity-bar">
+                                    <div class="severity-fill" id="severityFill" style="width: 0%"></div>
+                                </div>
+                                <span id="severityText">High</span>
+                            </div>
+
+                            <div class="remedies-grid">
+                                <div class="remedy-box organic">
+                                    <h4>🌿 Organic Remedy</h4>
+                                    <p id="organicRemedy">Remedy text goes here...</p>
+                                </div>
+                                <div class="remedy-box chemical">
+                                    <h4>🧪 Chemical Remedy</h4>
+                                    <p id="chemicalRemedy">Remedy text goes here...</p>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-primary btn-block" id="resetBtn">Scan Another Image</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features & Advantages -->
+        <section id="features" class="section-padding">
+            <div class="container">
+                <div class="grid-2">
+                    <div>
+                        <h3>Key Features</h3>
+                        <ul class="check-list">
+                            <li>Real-time AI detection</li>
+                            <li>Confidence scoring system</li>
+                            <li>Both Organic & Chemical remedies</li>
+                            <li>Farmer-friendly simple UI</li>
+                            <li>Mobile-responsive design</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Advantages</h3>
+                        <ul class="check-list">
+                            <li>Fast and accurate results</li>
+                            <li>Eco-friendly approach</li>
+                            <li>Reduces unnecessary fertilizer use</li>
+                            <li>Educational for students</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid-2" style="margin-top: 40px;">
+                    <div>
+                        <h3>⚠️ Limitations</h3>
+                        <ul class="feature-list">
+                            <li>Clear image needed for best results</li>
+                            <li>Dataset size affects accuracy</li>
+                            <li>Similar diseases may confuse classification</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>🚀 Future Scope</h3>
+                        <ul class="feature-list">
+                            <li>Android mobile app (TFLite model)</li>
+                            <li>Drone-based crop scanning</li>
+                            <li>IoT soil sensors integration</li>
+                            <li>Voice assistant in Hindi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Meet The Team</h2>
+                    <p>Department of Computer Science and Engineering</p>
+                </div>
+                <div class="grid-3 team-grid">
+                    <!-- Member 1 -->
+                    <div class="team-card">
+                        
+                        <h4>Deepak Jangid</h4>
+                        <p class="role">Coding & Model Development</p>
+                        <p class="session">Session: 2025–2026</p>
+                    </div>
+                    <!-- Member 2 -->
+                    <div class="team-card">
+                        
+                        <h4>Anuj Meena</h4>
+                        <p class="role">Testing, Debugging & QA</p>
+                        <p class="session">Session: 2025–2026</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>AgroVision</h3>
+                <p>AI-Based Leaf Disease Detection for Cowpea and Cluster Bean.</p>
+            </div>
+            <div class="footer-links">
+                <p>&copy; 2025 AgroVision Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
